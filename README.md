@@ -5,10 +5,10 @@
 <p align="center">
   <a href="https://leofullstack.pro"><img src="https://img.shields.io/badge/Portfólio-6D3DF0?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a>
   <a href="https://zentdigital.com.br"><img src="https://img.shields.io/badge/ZENT-15112B?style=for-the-badge&logo=rocket&logoColor=white" height="32" /></a>
-  <a href="https://www.linkedin.com/in/leo-ludwig-0547552aa/"><img src="https://img.shields.io/badge/LinkedIn-6D3DF0?style=for-the-badge&logo=linkedin&logoColor=white" height="32" /></a>
+  <a href="https://www.linkedin.com/in/leoludwigdev/"><img src="https://img.shields.io/badge/LinkedIn-6D3DF0?style=for-the-badge&logo=linkedin&logoColor=white" height="32" /></a>
   <a href="mailto:leoludwig26@gmail.com"><img src="https://img.shields.io/badge/Gmail-15112B?style=for-the-badge&logo=gmail&logoColor=white" height="32" /></a>
-  <a href="https://instagram.com/leo.ludwig26"><img src="https://img.shields.io/badge/Instagram-6D3DF0?style=for-the-badge&logo=instagram&logoColor=white" height="32" /></a>
-  <a href="https://discord.gg/wke4Zgws"><img src="https://img.shields.io/badge/Discord-15112B?style=for-the-badge&logo=discord&logoColor=white" height="32" /></a>
+  <a href="https://instagram.com/__leoo_dev"><img src="https://img.shields.io/badge/Instagram-__leoo__dev-6D3DF0?style=for-the-badge&logo=instagram&logoColor=white" height="32" /></a>
+  <img src="https://img.shields.io/badge/Discord-lwl2952-15112B?style=for-the-badge&logo=discord&logoColor=white" height="32" title="Discord: lwl2952" />
 </p>
 
 <img src="./about.svg" width="100%" alt="Sobre mim" />
