@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6D3DF0"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#6D3DF0" flood-opacity=".3"/></filter>
+    <style>
+      .sans{font-family:'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+      .serif{font-family:Georgia,'Times New Roman',serif;font-style:italic}
+      .c{opacity:0;animation:in .8s ease-out forwards}
+      .c1{animation-delay:.1s}.c2{animation-delay:.35s}.c3{animation-delay:.6s}
+      @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+      .dot{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.3}}
+    </style>
+  </defs>
+
+  <g class="c c1" filter="url(#sh)">
+    <rect x="6" y="10" width="384" height="276" rx="22" fill="#15112B" stroke="#2A2452"/>
+    <rect x="30" y="34" width="44" height="44" rx="12" fill="url(#g)"/>
+    <text x="52" y="63" text-anchor="middle" class="sans" font-size="20" fill="#fff">👨‍💻</text>
+    <text x="30" y="112" class="sans" font-size="24" font-weight="800" fill="#FFFFFF">Quem sou</text>
+    <text x="30" y="148" class="sans" font-size="16" fill="#B7B1D9">Desenvolvedor Full Stack com</text>
+    <text x="30" y="172" class="sans" font-size="16" fill="#B7B1D9">~4 anos em sistemas corporativos</text>
+    <text x="30" y="196" class="sans" font-size="16" fill="#B7B1D9">de missão crítica.</text>
+    <text x="30" y="248" class="serif" font-size="19" fill="#A78BFA">Clean Code · SOLID</text>
+    <text x="30" y="272" class="serif" font-size="19" fill="#A78BFA">Arquitetura em camadas</text>
+  </g>
+
+  <g class="c c2" filter="url(#sh)">
+    <rect x="408" y="10" width="384" height="276" rx="22" fill="#15112B" stroke="#2A2452"/>
+    <rect x="432" y="34" width="44" height="44" rx="12" fill="#2A2452"/>
+    <text x="454" y="63" text-anchor="middle" class="sans" font-size="20" fill="#fff">💼</text>
+    <text x="432" y="112" class="sans" font-size="24" font-weight="800" fill="#FFFFFF">Onde atuo</text>
+    <circle class="dot" cx="440" cy="143" r="5" fill="#22C55E"/>
+    <text x="454" y="149" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">Abase Sistemas</text>
+    <text x="454" y="172" class="sans" font-size="14" fill="#9C96C2">Folha de pagamento e RH público</text>
+    <circle class="dot" cx="440" cy="207" r="5" fill="#8B5CF6"/>
+    <text x="454" y="213" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">ZENT · Co-founder</text>
+    <text x="454" y="236" class="sans" font-size="14" fill="#9C96C2">Produtos digitais e landing pages</text>
+    <text x="432" y="272" class="sans" font-size="13" font-weight="600" fill="#A78BFA">📍 São José do Inhacorá / RS</text>
+  </g>
+
+  <g class="c c3" filter="url(#sh)">
+    <rect x="810" y="10" width="384" height="276" rx="22" fill="#241A52" stroke="#4C3AA0"/>
+    <rect x="834" y="34" width="44" height="44" rx="12" fill="url(#g)"/>
+    <text x="856" y="63" text-anchor="middle" class="sans" font-size="20" fill="#fff">⚡</text>
+    <text x="834" y="112" class="sans" font-size="24" font-weight="800" fill="#fff">O que faço</text>
+    <g class="sans" font-size="15" fill="#D9D2F2">
+      <text x="834" y="148">→ APIs REST em C# / ASP.NET Core</text>
+      <text x="834" y="174">→ Regras de folha, RH e eSocial</text>
+      <text x="834" y="200">→ Telas corporativas em ExtJS</text>
+      <text x="834" y="226">→ Apps desktop em .NET / WPF</text>
+    </g>
+    <rect x="834" y="244" width="230" height="30" rx="15" fill="url(#g)"/>
+    <text x="949" y="264" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#fff">6.000+ contribuições em 2026</text>
+  </g>
+</svg>
