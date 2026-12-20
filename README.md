@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=15112B&height=440&text=B" width="100%" />
+<img src="./banner.svg" width="100%" alt="Léo Ludwig — Full Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=22&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=1200&height=50&lines=Backend+em+C%23+e+ASP.NET+Core.;Folha+de+pagamento+e+RH+para+o+setor+p%C3%BAblico.;Integra%C3%A7%C3%B5es+com+o+eSocial.;Apps+desktop+para+Windows+em+.NET." width="100%" />
 
@@ -11,7 +11,7 @@
   <a href="https://discord.gg/wke4Zgws"><img src="https://img.shields.io/badge/Discord-15112B?style=for-the-badge&logo=discord&logoColor=white" height="32" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=15112B&height=300&text=A" width="100%" />
+<img src="./about.svg" width="100%" alt="Sobre mim" />
 
 <h3 align="center">✻ Stack</h3>
 
